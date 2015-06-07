@@ -6,10 +6,10 @@
 #Repositories
 Xiaomu Phase1 
    
-     git clone https://github.com/SmartFarm2005/Xiaomu_P1
+     git clone https://github.com/SmartFarm2015/Xiaomu_P1
 
 Xiaomu Phase2
 
-     git clone https://github.com/SmartFarm2005/Xiaomu_P2
+     git clone https://github.com/SmartFarm2015/Xiaomu_P2
 
 
