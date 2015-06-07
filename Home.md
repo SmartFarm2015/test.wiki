@@ -19,9 +19,13 @@ Xiaomu Phase2
     // 添加文件\修改代码
     ......
 
+    // 查看修改
+    git status -s
+    git diff 
+
     // 把修改的文件在本地进行提交
     git add *
     git commit *
 
-    // 把提交同步到github
+    // 把本地提交同步到github
     git push origin master
